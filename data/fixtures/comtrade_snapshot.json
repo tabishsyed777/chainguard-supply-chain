@@ -1,0 +1,2080 @@
+{
+  "records": [
+    {
+      "hs_code": "3920",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 27980268.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 379997223.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 339194274.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 118487560.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 209596739.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 358895381.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 750526099.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 23441954.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 161301653.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 11969039.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 88903985.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 21239379.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3920",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 73411435.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 19384763.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 6350176251.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 540499331.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 178506094.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 401966651.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 322564283.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 1926626536.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 71635052.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 100028487.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 36964098.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 447036410.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 1496904.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "3926",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 35767234.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 12943416.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 770792908.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 334224717.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 107263627.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 392901641.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 172332773.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 1090639003.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 14491754.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 162473729.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 22292456.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 135031245.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 1698145.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "4016",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 31901941.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 42666547.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 1859331711.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 319592276.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 150541612.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 184466731.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 166908022.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 1745080666.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 94115949.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 278554482.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 21521087.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 97788653.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 2104427.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7326",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 22449326.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 69781331.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 403633464.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 103501150.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 27322321.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 79640197.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 324568756.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 12184185.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 5729030.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 12002210.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 129945.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 4458473.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 5342859.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "7606",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 53162968.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 29689539.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 790224806.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 631719136.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 311035169.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 604932564.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 256476368.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 1207516326.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 50092126.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 364474556.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 12659708.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 11027075.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 13788635.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8412",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 53116646.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 37950895.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 1618658384.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 1463250982.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 306253929.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 658198726.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 618472808.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 4103888847.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 109402927.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 234573399.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 58551852.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 66960023.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 28260584.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8421",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 61770500.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 141103932.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 3512865349.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 1513390702.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 1078973880.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 1437806850.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 568527569.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 3256457537.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 88793831.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 664582718.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 82359124.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 375768229.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 34064567.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8481",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 174722460.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 190935698.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 1450322275.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 1370130268.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 841972684.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 1330223879.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 323404074.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 965476050.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 40226742.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 1034338294.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 13656716.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 100225864.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 8472658.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8483",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 66433807.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 3253826.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 15840738065.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 634491326.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 29209652.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 3142039903.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 4423049351.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 1377949766.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 6375661.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 9488948.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 66531900.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 726074226.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 36724188.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8507",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 15792876.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 131451.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 497516140.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 11105851.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 1168956.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 307807231.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 185902763.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 123031638.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 142128.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 1107627.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 19723.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8524",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 15692306.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 1343955.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 777432786.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 25253167.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 8460154.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 193876830.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 147243222.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 96802044.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 4947335.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 24655752.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 28636970.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 45801829.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8534",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 63932.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 50891637.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 2271415945.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 872134510.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 444389225.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 771317662.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 320926398.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 4288029627.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 19380483.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 355251847.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 62499157.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 305521582.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 45159354.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8536",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 65257239.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 867554.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 722919755.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 471493801.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 351434725.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 1074068292.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 1477961200.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 658764318.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 8626437.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 1971564700.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 561614534.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 5250837409.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 1394475.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8541",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 172611558.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 1383442.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 1845664125.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 730254711.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 22105102.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 1039397928.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 2400493160.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 1686573542.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 25313957.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 14920304.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 493163969.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 1713679035.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 212097.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8542",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 15404017.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 14424682.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 2137934308.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 957117021.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 63366763.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 1266484841.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 410163811.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 4163392219.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 31618519.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 74217852.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 138636024.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 578590113.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 2522079.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8543",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 7837911.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 46386564.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 3371852782.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 473269932.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 119445844.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 387366578.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 810160966.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 15621656160.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 108986419.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 703279982.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 23980951.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 1612785456.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "AE",
+      "partner_iso3": "ARE",
+      "partner_code": 784,
+      "import_value_usd": 12132366.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "8544",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 127577857.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "BR",
+      "partner_iso3": "BRA",
+      "partner_code": 76,
+      "import_value_usd": 539231.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "CN",
+      "partner_iso3": "CHN",
+      "partner_code": 156,
+      "import_value_usd": 308962585.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "DE",
+      "partner_iso3": "DEU",
+      "partner_code": 276,
+      "import_value_usd": 390834397.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "IT",
+      "partner_iso3": "ITA",
+      "partner_code": 380,
+      "import_value_usd": 30426541.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "JP",
+      "partner_iso3": "JPN",
+      "partner_code": 392,
+      "import_value_usd": 236308945.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "KR",
+      "partner_iso3": "KOR",
+      "partner_code": 410,
+      "import_value_usd": 39629827.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "MX",
+      "partner_iso3": "MEX",
+      "partner_code": 484,
+      "import_value_usd": 580348791.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "NL",
+      "partner_iso3": "NLD",
+      "partner_code": 528,
+      "import_value_usd": 18678600.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "IN",
+      "partner_iso3": "IND",
+      "partner_code": 699,
+      "import_value_usd": 24558188.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "SG",
+      "partner_iso3": "SGP",
+      "partner_code": 702,
+      "import_value_usd": 86996177.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "VN",
+      "partner_iso3": "VNM",
+      "partner_code": 704,
+      "import_value_usd": 72909875.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    },
+    {
+      "hs_code": "9001",
+      "partner_country": "TR",
+      "partner_iso3": "TUR",
+      "partner_code": 792,
+      "import_value_usd": 15722.0,
+      "period": "2023",
+      "flow": "US imports (M)"
+    }
+  ],
+  "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+  "reporter": "United States (USA, 842)",
+  "period": "2023",
+  "fetched_at": "2026-12-21T09:13:28.905052+00:00",
+  "provenance": "real",
+  "offline_fallback": false
+}
